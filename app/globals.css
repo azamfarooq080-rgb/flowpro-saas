@@ -1,0 +1,42 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: var(--font-dm-sans), "DM Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-heading: var(--font-manrope), "Manrope", ui-sans-serif, system-ui, sans-serif;
+  --color-navy-950: #0c1526;
+  --color-navy-900: #111c31;
+  --color-navy-800: #1b2b49;
+  --color-brand-600: #3568e8;
+  --color-brand-700: #2454d7;
+  --color-brand-50: #eef4ff;
+  --color-canvas: #f6f8fc;
+  --color-ink: #17243b;
+  --color-muted-ink: #758198;
+  --color-line: #e8edf4;
+}
+
+@layer base {
+  * {
+    box-sizing: border-box;
+    border-color: #e8edf4;
+  }
+
+  body {
+    margin: 0;
+    background-color: #f6f8fc;
+    color: #17243b;
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-heading);
+  }
+}
+
+.flowpro-card {
+  background: #ffffff;
+  border: 1px solid #e8edf4;
+  border-radius: 13px;
+  box-shadow: 0 8px 30px rgba(31, 53, 91, 0.055);
+}
